@@ -1,0 +1,55 @@
+{
+ "handle": "@sagix.io",
+ "time": "12:00 America/New_York",
+ "reels": [
+  {
+   "id": "01-reel-sky-stusds",
+   "date": "2026-12-04",
+   "post": "https://www.sagix.io/sky-stusds/",
+   "label": "Protocol Analysis · Sky",
+   "chord": [
+    73.42,
+    110.0,
+    146.83,
+    174.61,
+    220.0
+   ],
+   "cards": [
+    {
+     "img": "2026/12/sky-stusds-vessels.jpg",
+     "head": "The largest borrower in Sky's stUSDS pool is now Sky's own foundation.",
+     "sub": "Its vault owes 45% of everything the pool has lent.",
+     "kind": "hook"
+    },
+    {
+     "img": "2026/12/sky-stusds-hero.jpg",
+     "head": "In late November the pool had nothing left to withdraw.",
+     "sub": "Utilization reached 99.99%."
+    },
+    {
+     "img": "2026/12/sky-stusds-hero.jpg",
+     "head": "The rate hit its 50% maximum. Liquidations were off.",
+     "sub": "Borrowers had to sell SKY or find a buyer."
+    },
+    {
+     "img": "2026/12/sky-stusds-hero.jpg",
+     "head": "On November 30 a Galaxy-led group bought about $103 million of SKY.",
+     "sub": "From a company owned by Sky's co-founder, about a third below market."
+    },
+    {
+     "img": "2026/12/sky-stusds-dial.jpg",
+     "head": "One new delegate now holds 34.2% of the SKY in governance.",
+     "sub": "Its operator has not been named."
+    }
+   ],
+   "end": {
+    "img": "2026/12/sky-stusds-hero.jpg",
+    "title": "The stUSDS exit",
+    "line": "A $103 million SKY sale, a foundation vault and a new delegate",
+    "cta": "Full post: link in bio"
+   },
+   "caption": "Sky's stUSDS pool, which lends USDS against Sky's own SKY token, froze in November. On November 30 a Galaxy-led group bought about $103 million of SKY from a company owned by Sky's co-founder, and withdrawals reopened.\n\nThe largest borrower left in the pool is now the Sky Frontier Foundation, at 45% of everything the pool has lent. One new delegate holds 34.2% of the SKY deposited in Sky's governance contract.\n\nFull analysis with 20 sources on sagix.io, link in bio.\n\nEducational content, not financial advice.\n\n#defi #stablecoins #sky #makerdao #crypto #governance #sagix"
+  }
+ ],
+ "carousels": []
+}
