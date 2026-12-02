@@ -6,7 +6,8 @@
     "start": "eleventy --serve --port 8080",
     "build": "eleventy",
     "import": "node scripts/import-ghost.mjs",
-    "images": "python3 scripts/make-image-sizes.py"
+    "images": "python3 scripts/make-image-sizes.py",
+    "tables": "node scripts/tables/build.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "3.1.7",

@@ -26,7 +26,7 @@ eleventyExcludeFromCollections: true
         {%- if post.data.feature_image %}
         <media:content url="{{ site.url }}{{ post.data.feature_image }}" medium="image"/>
         {%- endif %}
-        <content:encoded><![CDATA[{% if post.data.feature_image %}<img src="{{ site.url }}{{ post.data.feature_image }}" alt="">{% endif %}{{ post.content | forFeed | safe }}]]></content:encoded>
+        <content:encoded><![CDATA[{% if post.data.feature_image %}<img src="{{ site.url }}{{ post.data.feature_image }}" alt="">{% endif %}{{ post.content | forFeed | tablesAsPictures | safe }}]]></content:encoded>
     </item>
     {%- endif %}
     {%- endfor %}

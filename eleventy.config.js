@@ -1,8 +1,11 @@
 import { existsSync, readFileSync } from "node:fs";
 import { EleventyHtmlBasePlugin } from "@11ty/eleventy";
+import { TABLE_PATTERN, tableKey, tableRows } from "./scripts/tables/tables.mjs";
 
 const site = JSON.parse(readFileSync(new URL("./src/_data/site.json", import.meta.url)));
 const imageSizes = JSON.parse(readFileSync(new URL("./src/_data/imageSizes.json", import.meta.url)));
+const tableImagesFile = new URL("./src/_data/tableImages.json", import.meta.url);
+const tableImages = existsSync(tableImagesFile) ? JSON.parse(readFileSync(tableImagesFile)) : {};
 
 // The site's look: one folder per theme in src/_includes/themes/. `theme` in site.json picks the live one;
 // THEME=<name> npm start previews another without changing it.
@@ -180,6 +183,30 @@ export default function (eleventyConfig) {
       .replace(/<figure[^>]*>/g, "<figure>")
       .replace(/ loading="lazy"/g, ""),
   );
+
+  // For the cross-post copies (Medium copy pages and the crosspost feeds): Medium's importer drops tables and
+  // Substack's flattens them, so each table becomes its picture from scripts/tables/build.mjs, linked from this
+  // GitHub Pages copy (the Ghost site does not have them). A table with no picture yet becomes one line per row.
+  eleventyConfig.addFilter("tablesAsPictures", function (html) {
+    return html.replace(TABLE_PATTERN, (table) => {
+      const rows = tableRows(table);
+      const picture = tableImages[tableKey(table)];
+      const escape = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      if (picture) {
+        const alt = rows.map((row) => row.filter(Boolean).join(", ")).join(". ");
+        return `<figure><img src="${site.mirrorUrl}${picture.src}" alt="${escape(alt.length > 1000 ? alt.slice(0, 997) + "..." : alt)}" width="${picture.width}" height="${picture.height}"></figure>`;
+      }
+      // The feeds hold only cross-posted posts, so warn there; the copy pages exist for every post.
+      if ((this.page.outputPath || "").endsWith(".xml")) console.warn(`[tables] no picture for the table starting "${rows[0]?.join(" | ")}" in ${this.page.url}; run node scripts/tables/build.mjs`);
+      const [head, ...body] = /<th[\s>]/.test(table) && rows.length > 1 ? rows : [[], ...rows];
+      return body
+        .map(([first, ...rest]) => {
+          const cells = rest.map((cell, i) => (head[i + 1] && cell ? `${head[i + 1]}: ${cell}` : cell)).filter(Boolean);
+          return `<p>${escape(cells.length ? `${first}. ${cells.join("; ")}.` : first)}</p>`;
+        })
+        .join("\n");
+    });
+  });
 
   eleventyConfig.addFilter("forFeed", (html) =>
     html

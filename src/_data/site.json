@@ -2,6 +2,7 @@
   "title": "Sagix",
   "description": "Sophisticated DeFi portfolio strategies for all market conditions. Sagix combines historical financial wisdom with expert analysis for discerning enthusiasts willing to learn..",
   "url": "https://www.sagix.io",
+  "mirrorUrl": "https://sagix-druid.github.io/apothecary",
   "theme": "casper",
   "colorScheme": "auto",
   "author": "Sagix",

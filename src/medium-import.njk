@@ -26,7 +26,7 @@ eleventyExcludeFromCollections: true
 {%- if post.data.feature_image %}
 <figure><img src="{{ site.url }}{{ post.data.feature_image }}" alt=""></figure>
 {%- endif %}
-{{ post.content | forFeed | forMediumImport | safe }}
+{{ post.content | forFeed | tablesAsPictures | forMediumImport | safe }}
 </article>
 </body>
 </html>
