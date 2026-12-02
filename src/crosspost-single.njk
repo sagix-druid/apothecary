@@ -1,0 +1,42 @@
+---js
+{
+  // One feed per cross-posted post, at /feeds/crosspost/<slug>.xml, so Substack's importer, which reads whole feeds, can import any single post.
+  // The test below matches the one in crosspost.njk.
+  pagination: {
+    data: "collections.posts",
+    size: 1,
+    alias: "post",
+    before: (posts) => posts.filter((p) => {
+      const tags = p.data.internal_tags || [];
+      const topics = p.data.topics || [];
+      const title = String(p.data.title || "").toLowerCase();
+      return tags.includes("#the-druid-deep-dive") || tags.includes("#ddd") || topics.includes("The Druid Deep Dive") || title.includes("druid deep dive")
+        || tags.includes("#sagix-apothecary") || tags.includes("#videos") || tags.includes("#video") || title.startsWith("video") || title.startsWith("new video");
+    }),
+  },
+  permalink: (data) => `/feeds/crosspost${data.post.url.replace(/\/$/, "")}.xml`,
+  eleventyExcludeFromCollections: true,
+}
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+    <title>{{ site.title }}</title>
+    <description>{{ site.description }}</description>
+    <link>{{ site.url }}/</link>
+    <atom:link href="{{ site.url }}{{ page.url }}" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    <item>
+        <title>{{ post.data.title }}</title>
+        <link>{{ site.url }}{{ post.url }}</link>
+        <guid isPermaLink="true">{{ site.url }}{{ post.url }}</guid>
+        <dc:creator>{{ site.author }}</dc:creator>
+        <pubDate>{{ post.date | rfc822 }}</pubDate>
+        <description>{{ post.data.excerpt | trimText }}</description>
+        {%- if post.data.feature_image %}
+        <media:content url="{{ site.url }}{{ post.data.feature_image }}" medium="image"/>
+        {%- endif %}
+        <content:encoded><![CDATA[{% if post.data.feature_image %}<img src="{{ site.url }}{{ post.data.feature_image }}" alt="">{% endif %}{{ post.content | forFeed | safe }}]]></content:encoded>
+    </item>
+</channel>
+</rss>
