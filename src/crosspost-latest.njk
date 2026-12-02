@@ -1,0 +1,39 @@
+---
+permalink: /feeds/crosspost-latest.xml
+eleventyExcludeFromCollections: true
+---
+{#- Only the newest post of /feeds/crosspost.xml, so Substack's importer, which reads whole feeds, can import a single new post. -#}
+{%- set eligible = [] %}
+{%- for post in collections.posts %}
+{%- set tags = post.data.internal_tags or [] %}
+{%- set topics = post.data.topics or [] %}
+{%- set title = post.data.title | lower %}
+{%- if "#the-druid-deep-dive" in tags or "#ddd" in tags or "The Druid Deep Dive" in topics or "druid deep dive" in title or "#sagix-apothecary" in tags or "#videos" in tags or "#video" in tags or title.startsWith("video") or title.startsWith("new video") %}
+{%- set _ = eligible.push(post) %}
+{%- endif %}
+{%- endfor %}
+{%- set post = eligible[0] -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+    <title>{{ site.title }}</title>
+    <description>{{ site.description }}</description>
+    <link>{{ site.url }}/</link>
+    <atom:link href="{{ site.url }}/feeds/crosspost-latest.xml" rel="self" type="application/rss+xml"/>
+    <language>en</language>
+    {%- if post %}
+    <item>
+        <title>{{ post.data.title }}</title>
+        <link>{{ site.url }}{{ post.url }}</link>
+        <guid isPermaLink="true">{{ site.url }}{{ post.url }}</guid>
+        <dc:creator>{{ site.author }}</dc:creator>
+        <pubDate>{{ post.date | rfc822 }}</pubDate>
+        <description>{{ post.data.excerpt | trimText }}</description>
+        {%- if post.data.feature_image %}
+        <media:content url="{{ site.url }}{{ post.data.feature_image }}" medium="image"/>
+        {%- endif %}
+        <content:encoded><![CDATA[{% if post.data.feature_image %}<img src="{{ site.url }}{{ post.data.feature_image }}" alt="">{% endif %}{{ post.content | forFeed | safe }}]]></content:encoded>
+    </item>
+    {%- endif %}
+</channel>
+</rss>
