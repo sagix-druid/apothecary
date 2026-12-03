@@ -131,7 +131,7 @@ The academic rigor behind Frankencoin provides a level of theoretical validation
 
 ### Frankencoin vs. Sky (formerly MakerDAO)
 
-For readers familiar with Sky/MakerDAO, which we cover on our [Sky protocol page](https://claude.ai/sky), here is how the two systems compare:
+For readers familiar with Sky/MakerDAO, which we cover on our [Sky protocol page](https://www.sagix.io/sky/), here is how the two systems compare:
 
 <div class="html-card">
 <table>
