@@ -9,6 +9,7 @@ const tidy = (text) => text.replace(/\s+/g, ' ').trim();
 // The table's cells as text, one array per row.
 export function tableRows(html) {
   const $ = cheerio.load(html, null, false);
+  $('br').replaceWith(' ');
   return $('tr')
     .map((_, tr) => [$(tr).find('th, td').map((_, cell) => tidy($(cell).text())).get()])
     .get()
@@ -32,6 +33,6 @@ export function isCrosspost(source) {
 
 // The text of the block just before a table, to find where it goes when adding the picture by hand.
 export function textBefore(source, index) {
-  const blocks = source.slice(0, index).replace(/<[^>]+>/g, '\n').split(/\n\s*\n|\n/).map(tidy).filter((t) => t.length > 1);
+  const blocks = source.slice(0, index).replace(/<\/?[a-zA-Z][^>]*>/g, '\n').split(/\n\s*\n|\n/).map(tidy).filter((t) => t.length > 1);
   return blocks.at(-1) || '';
 }
