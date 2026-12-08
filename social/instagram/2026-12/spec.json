@@ -49,6 +49,54 @@
     "cta": "Full post: link in bio"
    },
    "caption": "Sky's stUSDS pool, which lends USDS against Sky's own SKY token, froze in November. On November 30 a Galaxy-led group bought about $103 million of SKY from a company owned by Sky's co-founder, and withdrawals reopened.\n\nThe largest borrower left in the pool is now the Sky Frontier Foundation, at 45% of everything the pool has lent. One new delegate holds 34.2% of the SKY deposited in Sky's governance contract.\n\nFull analysis with 20 sources on sagix.io, link in bio.\n\nEducational content, not financial advice.\n\n#defi #stablecoins #sky #makerdao #crypto #governance #sagix"
+  },
+  {
+   "id": "02-reel-bitcoin-quantum-fed",
+   "date": "2026-12-07",
+   "post": "https://www.sagix.io/bitcoin-quantum-fed/",
+   "label": "Sagix Analysis · Bitcoin",
+   "chord": [
+    65.41,
+    98.0,
+    130.81,
+    155.56,
+    196.0
+   ],
+   "cards": [
+    {
+     "img": "2026/12/bitcoin-quantum-fed-hero.jpg",
+     "head": "Bitcoin fell 28% in four days on a warning that never names it.",
+     "sub": "No algorithm, no deadline, no cryptocurrency.",
+     "kind": "hook"
+    },
+    {
+     "img": "2026/12/bitcoin-quantum-fed-envelope.jpg",
+     "head": "No public result shows a practical attack on bitcoin's signatures.",
+     "sub": "What was found is still undisclosed."
+    },
+    {
+     "img": "2026/12/bitcoin-quantum-fed-dominoes.jpg",
+     "head": "It had already lost 26% before the scare.",
+     "sub": "Then $3.67 billion of crypto positions were liquidated in one day."
+    },
+    {
+     "img": "2026/12/bitcoin-quantum-fed-dot-plot.jpg",
+     "head": "The Fed decides on Wednesday, December 9.",
+     "sub": "Watch where the 2027 dots go."
+    },
+    {
+     "img": "2026/12/bitcoin-quantum-fed-gold-bar.jpg",
+     "head": "Gold rose for three months into Volcker's tightening.",
+     "sub": "Then it fell 63% from its high."
+    }
+   ],
+   "end": {
+    "img": "2026/12/bitcoin-quantum-fed-hero.jpg",
+    "title": "The quantum panic",
+    "line": "What was published, who sold, and the part with a date",
+    "cta": "Full post: link in bio"
+   },
+   "caption": "Bitcoin lost 28% in four days after a U.S. cryptography warning that names no algorithm and no cryptocurrency. No public result shows a practical attack on the signatures that secure it, and what was found has not been disclosed.\n\nA quarter of its value had already gone in the five weeks before, while the Federal Reserve turned toward a second rate increase. The decision lands Wednesday, December 9.\n\nFull analysis with 43 sources on sagix.io, link in bio.\n\nEducational content, not financial advice. Figures as of December 7, 2026.\n\n#bitcoin #btc #quantumcomputing #cryptography #federalreserve #crypto #sagix"
   }
  ],
  "carousels": []
