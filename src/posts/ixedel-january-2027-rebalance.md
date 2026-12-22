@@ -215,7 +215,7 @@ The proposal is open for comment on the Reserve forum, where Sagix is asking for
 
 **Methodological note**: This article draws on Reserve Protocol data, Ethereum contracts, protocol APIs, Federal Reserve statements and projections, and U.S. government statistics. The numbered citation system allows readers to verify specific claims against original sources rather than relying on secondary interpretations.
 
-**Conflict disclosure**: Sagix created ixEDEL and wrote the rebalance proposal described here. That should be considered when evaluating the information presented.
+**Conflict disclosure**: The author holds ixEDEL. Sagix created ixEDEL and wrote the rebalance proposal described here. Both facts should be considered when evaluating the information presented.
 
 References to modern financial systems, cryptocurrency protocols, or DeFi mechanisms are made for educational comparison purposes only. These comparisons do not constitute endorsements, recommendations, or predictions about the performance or suitability of any current financial products or services.
 
