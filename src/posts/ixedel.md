@@ -20,7 +20,7 @@ Mint ixedel here:
 
 *   **Resilient Portfolio Strategy**: Club Edelweiss (ixEDEL) uses risk parity to balance 40% yield-stablecoins, 20% tokenized gold, 20% Swiss Franc, and 20% Bitcoin for stability in any economic regime: inflation, deflation, growth, or stagnation.
 *   **Crypto Upside with Reduced Risk**: Captures Bitcoin's potential with reduced through low-correlation assets, avoiding macro bets for engineered diversification.
-*   **Strong Performance Metrics**: Backtested Sharpe ratio of 1.24 (2020–2026) shows superior risk-adjusted returns compared to traditional holdings.
+*   **Live Result So Far**: From launch on January 14, 2026 to December 22, 2026, ixEDEL fell 17% while Bitcoin fell 53%. Its worst fall on daily prices was 19%, against 56% for Bitcoin.
 *   **Transparent & Community-Driven**: On-chain Ethereum setup with yearly rebalancing via votes and a low 0.30% annual fee.
 
 ---
@@ -161,7 +161,9 @@ No prediction is required. The portfolio simply holds assets that respond differ
 
 ## Historical performance context
 
-Backtesting the underlying asset allocation from 2020–2026 yields a **Sharpe ratio of 1.24**, indicating favorable risk-adjusted returns.
+From launch on January 14, 2026 to December 22, 2026, ixEDEL fell 17% and Bitcoin fell 53%. On daily prices, ixEDEL's worst fall was 19% and Bitcoin's was 56%.
+
+At launch we published a backtest for January 2020 to January 2026 with a Sharpe ratio of 1.24. It is a simulation, and the [comparison chart](/ixassets/) published with it lists a mix of 27% Bitcoin, 21% gold, 17.5% Swiss franc and 34.5% stablecoins, not the 20/20/20/40 basket that went live. The first eleven months live were negative, so we no longer use that ratio to describe ixEDEL.
 
 Important caveats:
 
@@ -169,7 +171,7 @@ Important caveats:
 *   Actual DTF performance will differ due to fees, slippage, and execution timing
 *   The strategy has limited live track record
 
-The Sharpe ratio suggests the diversification benefit is real, but investors should size positions appropriately for an unproven on-chain strategy.
+ixEDEL lost about a third as much as Bitcoin, but it still lost. Investors should size positions appropriately for an unproven on-chain strategy.
 
 ---
 

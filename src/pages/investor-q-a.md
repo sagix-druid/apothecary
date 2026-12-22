@@ -37,7 +37,7 @@ A alternativa é mais comum é ficar em dólar, mas isso faz perder o upside. N�
 
 Três coisas:
 
-**Primeiro: prova em campo.** Quando BTC caiu 25%, o ixEDEL caiu 1.5%. Sharpe 1.24 vs 0.81 do BTC puro. Não é backtest. Aconteceu, com dinheiro real, onchain.
+**Primeiro: prova em campo.** Do lançamento, em 14 de janeiro de 2026, até 22 de dezembro de 2026, o BTC caiu 53% e o ixEDEL caiu 17%. Na pior queda, em preços diários, o BTC perdeu 56% e o ixEDEL, 19%. Isso aconteceu com dinheiro real, onchain. O Sharpe de 1,24 (contra 0,81 do BTC puro), que esta página citava como resultado real, vem de um backtest de janeiro de 2020 a janeiro de 2026.
 
 **Segundo: composabilidade.** O ixEDEL é o "átomo defensivo" que entra dentro de outros produtos. ixETH (Ethereum) usa 30% de ixEDEL como âncora. Cada novo produto gera demanda composta pelo ixEDEL. É como o cimento de uma construção: quanto mais andares, mais cimento precisa. Para um gestor de multimercado, pense no ixEDEL como uma Margem Eficiente: enquanto o fundo tradicional deixa o caixa em títulos públicos rendendo pouco acima da inflação, o ixEDEL é um caixa que produz yield em dólar e protege o principal com ouro e franco suíço. O capital parado vira capital produtivo, sem aumentar o risco do fundo.
 
